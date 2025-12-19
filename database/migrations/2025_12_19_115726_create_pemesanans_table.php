@@ -16,7 +16,7 @@ return new class extends Migration
             $table->foreignId('pelanggan_id')->constrained()->cascadeOnDelete();
             $table->date('tanggal_pesan');
             $table->date('tanggal_acara');
-            $table->integer('total_harga');
+            $table->integer('total_harga')->default(0);
             $table->enum('status', ['Menunggu', 'Diproses', 'Selesai']);
             $table->timestamps();
             });

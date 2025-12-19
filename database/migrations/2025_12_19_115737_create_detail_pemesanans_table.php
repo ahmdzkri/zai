@@ -16,7 +16,7 @@ return new class extends Migration
             $table->foreignId('pemesanan_id')->constrained()->cascadeOnDelete();
             $table->foreignId('menu_id')->constrained()->cascadeOnDelete();
             $table->integer('jumlah');
-            $table->integer('subtotal');
+            $table->integer('subtotal')->default(0);
             $table->timestamps();
 });
     }
